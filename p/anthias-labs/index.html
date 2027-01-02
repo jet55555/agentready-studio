@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex">
+  <title>Anthias Labs — Live MCP &amp; llms.txt Readiness Proof | AgentReady Studio</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: light-dark(#f8fafc, #090d16);
+      --surface: light-dark(#ffffff, #111827);
+      --surface-alt: light-dark(#f1f5f9, #0f172a);
+      --border: light-dark(#e2e8f0, #1f2937);
+      --text: light-dark(#0f172a, #f3f4f6);
+      --muted: light-dark(#475569, #9ca3af);
+      --accent: light-dark(#2563eb, #38bdf8);
+      --accent-fg: light-dark(#ffffff, #06131f);
+      --ok: light-dark(#059669, #34d399);
+      --warn: light-dark(#d97706, #fbbf24);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 72px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 20px; border-bottom: 1px solid var(--border); flex-wrap: wrap; gap: 10px; }
+    .brand { font-weight: 800; text-decoration: none; color: var(--text); }
+    .tag { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 650; border: 1px solid var(--border); background: var(--surface); }
+    .tag.ok { color: var(--ok); }
+    .tag.warn { color: var(--warn); }
+    h1 { font-size: clamp(1.7rem, 3.5vw, 2.4rem); letter-spacing: -0.02em; margin: 22px 0 8px; }
+    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 24px 0; }
+    .metric { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+    .metric .label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .metric .val { font-size: 1.55rem; font-weight: 800; margin-top: 4px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px; margin-top: 22px; }
+    .card h2 { margin: 0 0 10px; font-size: 1.25rem; }
+    pre { color-scheme: dark; background: #0b1120; color: #e5e7eb; padding: 14px 16px; border-radius: 10px; overflow-x: auto; font-size: 0.84rem; border: 1px solid #1e293b; margin: 10px 0 0; }
+    .tool-box { border-top: 1px solid var(--border); padding-top: 16px; margin-top: 16px; }
+    .tool-box:first-of-type { border-top: none; padding-top: 0; margin-top: 8px; }
+    .invoice-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 16px; }
+    .tier { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .tier.primary { border-color: var(--accent); }
+    .amt { font-size: 1.65rem; font-weight: 800; color: var(--accent); margin: 6px 0; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .addr-box { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 14px; margin-top: 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; word-break: break-all; font-size: 0.9rem; }
+    button.copy-btn, a.btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: 650;
+      font-size: 0.85rem;
+      border: 1px solid var(--border);
+      background: var(--accent);
+      color: var(--accent-fg);
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.84rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/agentready-studio/">&larr; AgentReady Studio</a>
+      <span class="tag ok">Live API Verification Snapshot &middot; 2027-01-02T13:03:33Z</span>
+    </header>
+
+    <h1>Anthias Labs &mdash; AI-Agent &amp; MCP Readiness Proof</h1>
+    <p style="color: var(--muted); margin: 0;">Prepared specifically for <strong>anthias.xyz</strong> (<a href="https://anthias.xyz" style="color: var(--accent);">Reference Site / Docs</a>). Tool outputs below were captured live against public read-only protocol &amp; on-chain data feeds.</p>
+
+    <div class="metrics">
+      <div class="metric">
+        <div class="label">Current /llms.txt Status</div>
+        <div class="val" style="color: var(--warn);">Missing (404)</div>
+      </div>
+      <div class="metric">
+        <div class="label">Context Token Savings</div>
+        <div class="val" style="color: var(--ok);">-96.8%</div>
+      </div>
+      <div class="metric">
+        <div class="label">HTML Docs vs llms.txt</div>
+        <div class="val">7,602 &rarr; 245 tok</div>
+      </div>
+      <div class="metric">
+        <div class="label">Verified Live MCP Tools</div>
+        <div class="val" style="color: var(--ok);">2 Passing</div>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>1. Live MCP Tool Execution Results (Anthias Labs Protocol &amp; Ecosystem Feeds)</h2>
+      <div class="tool-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <div><strong><code>get_anthias_labs_live_tvl</code></strong> &mdash; <span style="color:var(--muted);font-size:0.9rem;">Fetch real-time aggregate TVL (USD) for Anthias Labs</span></div>
+          <span class="tag ok">HTTP 200 &middot; 398 ms</span>
+        </div>
+        <div style="font-size:0.8rem;color:var(--muted);margin-top:4px;"><code>GET https://api.llama.fi/tvl/anthias-labs</code></div>
+        <pre><code>6197093.188582848</code></pre>
+      </div>
+<div class="tool-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <div><strong><code>get_anthias_labs_chain_breakdown</code></strong> &mdash; <span style="color:var(--muted);font-size:0.9rem;">Fetch multi-chain TVL breakdown, active chains, and metadata for Anthias Labs</span></div>
+          <span class="tag ok">HTTP 200 &middot; 620 ms</span>
+        </div>
+        <div style="font-size:0.8rem;color:var(--muted);margin-top:4px;"><code>GET https://api.llama.fi/protocol/anthias-labs</code></div>
+        <pre><code>{
+  &quot;name&quot;: &quot;Anthias Labs&quot;,
+  &quot;symbol&quot;: &quot;-&quot;,
+  &quot;category&quot;: &quot;Risk Curators&quot;,
+  &quot;description&quot;: &quot;Anthias Labs is a boutique on-chain advisory firm focused on DeFi risk management and system design&quot;,
+  &quot;chains&quot;: [
+    &quot;Base&quot;
+  ],
+  &quot;currentChainTvls&quot;: {
+    &quot;Base&quot;: 6197093.18858
+  },
+  &quot;url&quot;: &quot;https://anthias.xyz&quot;
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Generated <code>llms.txt</code> Discovery Index Preview</h2>
+      <p style="color: var(--muted); font-size: 0.9rem; margin: 0;">Drop-in root index allowing Cursor, Claude Code, and Windsurf agents to discover your exact schemas without scraping heavy frontend HTML:</p>
+      <pre><code># Anthias Labs — AI Agent &amp; LLM Developer Index
+
+&gt; Real-time DeFi protocol analytics, TVL &amp; developer query tools for Anthias Labs (anthias.xyz)
+
+## Core Links
+- [Official Website](https://anthias.xyz): Protocol overview and application portal
+- [Developer &amp; API Docs](https://anthias.xyz): Canonical endpoint schemas and integration guides
+
+## Verified Read-Only MCP Tools
+- `get_anthias_labs_live_tvl` (GET `https://api.llama.fi/tvl/anthias-labs`): Fetch real-time aggregate TVL (USD) for Anthias Labs [params: none; live HTTP 200 in 398ms]
+- `get_anthias_labs_chain_breakdown` (GET `https://api.llama.fi/protocol/anthias-labs`): Fetch multi-chain TVL breakdown, active chains, and metadata for Anthias Labs [params: none; live HTTP 200 in 620ms]
+
+## Safety &amp; Rate-Limit Guidelines for Agents
+- Prefer read-only JSON endpoints above over scraping rendered HTML documentation.
+- Never pass private keys or mnemonics into MCP tool parameters; construct unsigned payloads locally.
+</code></pre>
+    </section>
+
+    <section class="card" id="checkout">
+      <h2>3. Instant Async Turnkey Handover (No Sales Call Required)</h2>
+      <p style="color: var(--muted); font-size: 0.92rem; margin: 0;">
+        To receive the complete production repository (all core endpoints, Zod validation, unit tests, full <code>llms-full.txt</code>, and docs PR under MIT license) within <strong>24&ndash;48 hours</strong>, transfer the exact 2-decimal quote amount below. Our on-chain verifier matches the exact cents automatically after 15 confirmations:
+      </p>
+
+      <div class="invoice-grid">
+        <div class="tier primary">
+          <span class="tag ok">Early-Bird Launch Pack</span>
+          <div class="amt">499.42 USDT</div>
+          <div style="font-size: 0.86rem; color: var(--muted);">Full read-only TypeScript MCP Server (8&ndash;15 endpoints) + <code>llms.txt</code> &amp; <code>llms-full.txt</code> + tests + docs PR.</div>
+        </div>
+        <div class="tier">
+          <span class="tag">Protocol Pro Pack</span>
+          <div class="amt">999.42 USDT</div>
+          <div style="font-size: 0.86rem; color: var(--muted);">Launch Pack + dry-run tx simulation guards + auto-sync GitHub Action + TS/Python examples + 30d support.</div>
+        </div>
+        <div class="tier">
+          <span class="tag">Docs-Only Fast Pack</span>
+          <div class="amt">249.42 USDT</div>
+          <div style="font-size: 0.86rem; color: var(--muted);">Normalized <code>llms.txt</code> + <code>llms-full.txt</code> + OpenAPI agent schema fixes + auto-sync GitHub Action.</div>
+        </div>
+      </div>
+
+      <div class="addr-box">
+        <div>
+          <div style="font-size: 0.78rem; color: var(--muted); text-transform: uppercase;">Network: <strong>BSC (BEP20)</strong> &middot; Token: <strong>USDT</strong></div>
+          <div class="mono" id="pay-addr">0x248a4f93614d9f8af400c2d8f5dd8d4afc439e28</div>
+        </div>
+        <button class="copy-btn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('pay-addr').textContent).then(()=>{this.textContent='Copied Address ✓'})">Copy Address</button>
+      </div>
+
+      <p style="font-size: 0.86rem; color: var(--muted); margin: 14px 0 0;">
+        After sending, reply to our email (or click <a href="mailto:yujie55555@gmail.com?subject=Anthias%20Labs%20MCP%20Order%20Confirmation%20%28anthias-labs%29" style="color: var(--accent);">Send TxHash &amp; GitHub Handle</a>) with your target GitHub org/repo for immediate delivery. Need custom scope adjustments first? Just reply directly to the email thread.
+      </p>
+    </section>
+
+    <footer>
+      Prepared by AgentReady Studio &middot; Zero private-key access &middot; 100% MIT code ownership transferred on delivery.
+    </footer>
+  </div>
+</body>
+</html>
